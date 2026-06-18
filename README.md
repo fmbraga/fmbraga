@@ -26,6 +26,7 @@ That kind of maintenance work is part of how I approach production engineering: 
 - [`delta_crdt_ex`](https://github.com/fmbraga/delta_crdt_ex) - Elixir distributed systems work around Delta CRDTs, state synchronization, and eventually consistent coordination.
 - [`horde`](https://github.com/fmbraga/horde) - Elixir distributed supervision and registry work, useful for understanding fault tolerance, dynamic clusters, and process orchestration.
 - [`Brate/me-exporter`](https://github.com/Brate/me-exporter) - Go-based Prometheus exporter for Dell ME Series storage, connecting infrastructure operations with monitoring and observability.
+- [`Brate/esaml`](https://github.com/Brate/esaml) - Erlang SAML library fork maintained for internal production needs, including OTP compatibility and signing-related fixes.
 
 Other public work includes TypeScript/Go templates, Elixir exercises, and production-oriented forks used to patch or adapt dependencies for internal systems.
 
